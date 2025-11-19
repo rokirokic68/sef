@@ -1,0 +1,12 @@
+{
+  "name": "sef-bot",
+  "version": "1.0.0",
+  "description": "Discord bot za prikaz i upravljanje sefom",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.0"
+  }
+}
